@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTOFOLIO YOLETA AISHA SETYORINI</title>
+</head>
+<body>
+    <h1>YOLETA AISHA SETYORINI</h1>
+    <h2> Mahasiswa Sistem Informasi</h2>
+
+    <p>HAI! Saya adalah seorang mahasiswa yang bersemangat untuk belajar tentang pengembangan web. Saya suka memecahkan masalah dan menciptakan aplikasi yang berguna bagi orang lain.</p>
+
+<h3>Hobi Saya adalah:</h3>
+<ul>
+    <li>Membaca buku</li>
+    <li>Bermain gitar dan menyanyi</li>
+    <li>Menonton drama korea bergenre thriller</li>
+</ul>
+
+
+    
+</body>
+</html>
